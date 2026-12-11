@@ -60,7 +60,7 @@ Todo está en `app/src/main/res/values/config.xml`:
 
 | Ajuste | Para qué |
 |---|---|
-| `nombre` | Tu nombre para el saludo ("BUENOS DÍAS, ALEJO"). |
+| `nombre` | Tu nombre para el saludo ("BUENOS DÍAS, NOMBRE"). |
 | `dock_default` | Las 6 apps del dock al instalar (paquetes). Luego se reorganiza desde el TV. |
 | `orden_panel` | Apps que van primero en "Todas las apps". |
 | `ocultas` | Apps que no se muestran. |
@@ -97,5 +97,3 @@ adb shell am start -n com.alejo.tv.orbe/.MainActivity --ez mensaje true     # un
 - Datos: clima de [Open-Meteo](https://open-meteo.com); con el Worker opcional, películas y series de [TMDB](https://www.themoviedb.org).
   Este producto usa la API de TMDB, pero TMDB no lo respalda ni lo certifica.
 - Los logos de las apps que se ven en las capturas pertenecen a sus dueños.
-
-Hecho por Alejo, en Medellín.
