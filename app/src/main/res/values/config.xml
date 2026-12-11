@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dock predeterminado (6). Se puede reorganizar desde el TV: Personalizar > Organizar dock. -->
+    <string-array name="dock_default" translatable="false">
+        <item>com.google.android.youtube.tv</item>
+        <item>com.netflix.ninja</item>
+        <item>com.wbd.stream</item>
+        <item>com.disney.disneyplus</item>
+        <item>com.crunchyroll.crunchyroid</item>
+        <item>com.stremio.one</item>
+    </string-array>
+    <!-- Orden del panel Todas las apps; el resto va despues en orden alfabetico -->
+    <string-array name="orden_panel" translatable="false">
+        <item>com.nuvio.app</item>
+        <item>com.amazon.amazonvideo.livingroom</item>
+        <item>com.apple.atve.androidtv.appletv</item>
+        <item>com.spotify.tv.android</item>
+        <item>tv.twitch.android.app</item>
+        <item>org.videolan.vlc</item>
+        <item>com.esaba.downloader</item>
+    </string-array>
+    <string-array name="ocultas" translatable="false">
+        <item>com.tcl.tv</item>
+        <item>com.tcl.suspension</item>
+        <item>com.gathin.tvhome</item>
+        <item>com.alejo.tv.fichero</item>
+        <item>com.alejo.tv.cerrarapps</item>
+        <item>com.alejo.tv.orbe</item>
+    </string-array>
+    <!-- Tu nombre: Orbe te saluda con el ("BUENOS DIAS, ALEJO") -->
+    <string name="nombre" translatable="false">Alejo</string>
+    <!-- Opcional: URL de tu Worker de Cloudflare para las recomendaciones con IA (ej. https://orbe.TU-CUENTA.workers.dev/orbe) -->
+    <string name="worker_url" translatable="false"></string>
+</resources>

@@ -1,0 +1,12 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+.idea/
+*.iml
+.DS_Store
+# fuente con licencia propia (no se distribuye)
+app/src/main/assets/fonts/ndot57.ttf
