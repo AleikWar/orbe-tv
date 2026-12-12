@@ -4,7 +4,7 @@ Orbe es un launcher (pantalla de inicio) hecho desde cero para Android TV, con e
 un reloj de puntos animado y **Orbe**, una mascota de luz que te acompaña, reacciona a lo que haces y te recomienda
 qué ver.
 
-Nació para un TV TCL 43" P7K (Google TV, Android 12, 1080p), pero funciona en cualquier Android TV con Android 8 o superior.
+Nació para un TV TCL 43" P7K (Google TV, Android 12), pero funciona en cualquier Android TV con Android 8 o superior.
 
 ![Inicio de Orbe](docs/inicio.jpg)
 
